@@ -1,0 +1,70 @@
+{
+  "name": "sovann-dev",
+  "version": "1.0.0",
+  "description": "Bakong KHQR for Node.js: generate payment QR codes with the ៛ / $ logo and check payments via the Bakong Open API.",
+  "main": "./dist/index.cjs",
+  "scripts": {
+    "build": "tsup",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "bakong",
+    "khqr",
+    "cambodia",
+    "nbc",
+    "qr",
+    "qrcode",
+    "payment",
+    "riel",
+    "aba",
+    "wing"
+  ],
+  "author": "SOVANN DEV (https://github.com/sovannchhorn)",
+  "license": "MIT",
+  "dependencies": {
+    "bakong-khqr": "^1.0.20",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/qrcode": "^1.5.6",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3"
+  },
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sovannchhorn/sovann-dev.git"
+  },
+  "homepage": "https://github.com/sovannchhorn/sovann-dev#readme",
+  "bugs": {
+    "url": "https://github.com/sovannchhorn/sovann-dev/issues"
+  },
+  "type": "module",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  }
+}
